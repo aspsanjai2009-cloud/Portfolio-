@@ -177,4 +177,16 @@ footer{text-align:center;color:#91a0bb;padding:25px}
 </main>
 </body>
 </html>
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #080b18 !important;
+    color: #ffffff !important;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+body {
+    min-height: 100vh;
+}
  
